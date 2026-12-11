@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  annotations:
+    backstage.io/managed-by-location: url:https://github.com/spotify-portal-public-demo/mcp-catalog/blob/master/skills/how-to-write-tests/SKILL.md
+    backstage.io/managed-by-origin-location: url:https://github.com/spotify-portal-public-demo/mcp-catalog/blob/master/skills/how-to-write-tests/SKILL.md
+    backstage.io/source-location: url:https://github.com/spotify-portal-public-demo/mcp-catalog/blob/master/skills/how-to-write-tests/SKILL.md
+  name: how-to-write-tests
+  namespace: default
+  title: How to write tests
+  description: How to write tests
+spec:
+  type: skill
+  owner: localhosts
+  lifecycle: experimental
